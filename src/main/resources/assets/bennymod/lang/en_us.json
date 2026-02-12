@@ -1,0 +1,13 @@
+{
+  "itemGroup.bennymod": "Example Mod Tab",
+  "block.bennymod.example_block": "Example Block",
+  "item.bennymod.example_item": "Example Item",
+
+  "bennymod.configuration.title": "BennyMod Configs",
+  "bennymod.configuration.section.bennymod.common.toml": "BennyMod Configs",
+  "bennymod.configuration.section.bennymod.common.toml.title": "BennyMod Configs",
+  "bennymod.configuration.items": "Item List",
+  "bennymod.configuration.logDirtBlock": "Log Dirt Block",
+  "bennymod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "bennymod.configuration.magicNumber": "Magic Number"
+}
